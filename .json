@@ -1,0 +1,191 @@
+{
+  "name": "TVA_TimeVariance",
+  "device": "HuaweiBand10",
+  "width": 194,
+  "height": 368,
+  "bg_color": "#000000",
+  "elements": [
+    {
+      "type": "text",
+      "text": "TVA",
+      "x": 18,
+      "y": 28,
+      "size": 18,
+      "color": "#FF6B00",
+      "bold": true
+    },
+    {
+      "type": "text",
+      "text": "TIME VARIANCE",
+      "x": 48,
+      "y": 18,
+      "size": 7,
+      "color": "#FFA500"
+    },
+    {
+      "type": "text",
+      "text": "AUTHORITY",
+      "x": 48,
+      "y": 28,
+      "size": 7,
+      "color": "#FFA500"
+    },
+    {
+      "type": "rect",
+      "x": 10,
+      "y": 42,
+      "w": 174,
+      "h": 56,
+      "color": "#FF6B00",
+      "stroke": 1,
+      "radius": 4
+    },
+    {
+      "type": "polyline",
+      "points": [[18,68],[40,58],[62,72],[84,56],[106,70],[128,54],[150,68],[170,58]],
+      "color": "#FF8C00",
+      "width": 2,
+      "animated": "pulse"
+    },
+    {
+      "type": "text",
+      "text": "EVENTS",
+      "x": 16,
+      "y": 88,
+      "size": 6,
+      "color": "#FFA500"
+    },
+    {
+      "type": "text",
+      "text": "DATE",
+      "x": 62,
+      "y": 88,
+      "size": 6,
+      "color": "#FFA500"
+    },
+    {
+      "type": "text",
+      "text": "TIME",
+      "x": 108,
+      "y": 88,
+      "size": 6,
+      "color": "#FFA500"
+    },
+    {
+      "type": "text",
+      "text": "LOCATION",
+      "x": 144,
+      "y": 88,
+      "size": 6,
+      "color": "#FFA500"
+    },
+    {
+      "type": "text",
+      "text": "6641160-027   08.03.1527   16:28:31  Phong Nha, VN",
+      "x": 12,
+      "y": 96,
+      "size": 5,
+      "color": "#FF8C00"
+    },
+    {
+      "type": "text",
+      "text": "6641160-031   03.31.1492   04:06:03  Lisbon, PT",
+      "x": 12,
+      "y": 104,
+      "size": 5,
+      "color": "#FF8C00"
+    },
+    {
+      "type": "text",
+      "text": "01:37",
+      "x": 30,
+      "y": 160,
+      "size": 48,
+      "color": "#FFB000",
+      "font": "seven_segment",
+      "bold": true,
+      "animation": "minute_blink_colon"
+    },
+    {
+      "type": "text",
+      "text": "Tue, Dec 29",
+      "x": 106,
+      "y": 190,
+      "size": 11,
+      "color": "#FF8C00"
+    },
+    {
+      "type": "battery",
+      "x": 18,
+      "y": 224,
+      "size": 10,
+      "color": "#FFA500",
+      "format": "%d%%"
+    },
+    {
+      "type": "steps",
+      "x": 18,
+      "y": 250,
+      "size": 10,
+      "color": "#FFA500",
+      "format": "%d"
+    },
+    {
+      "type": "text",
+      "text": "LOCATION",
+      "x": 18,
+      "y": 278,
+      "size": 7,
+      "color": "#FF8C00"
+    },
+    {
+      "type": "weather_location",
+      "x": 18,
+      "y": 288,
+      "size": 9,
+      "color": "#FFB000",
+      "fallback": "Cookeville, USA"
+    },
+    {
+      "type": "image",
+      "src": "tva_mascot.png",
+      "x": 130,
+      "y": 250,
+      "w": 36,
+      "h": 36,
+      "color": "#FFA500"
+    },
+    {
+      "type": "rect",
+      "x": 18,
+      "y": 318,
+      "w": 40,
+      "h": 4,
+      "color": "#FF6B00"
+    },
+    {
+      "type": "text",
+      "text": "FOR ALL TIME. ALWAYS.",
+      "x": 62,
+      "y": 320,
+      "size": 8,
+      "color": "#FFA500"
+    }
+  ],
+  "animations": [
+    {
+      "name": "minute_blink_colon",
+      "target": "colon",
+      "type": "blink",
+      "interval_ms": 1000
+    },
+    {
+      "name": "pulse",
+      "target": "timeline",
+      "type": "alpha_pulse",
+      "min": 0.6,
+      "max": 1.0,
+      "duration_ms": 2000
+    }
+  ]
+}
